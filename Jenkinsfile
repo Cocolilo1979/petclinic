@@ -21,7 +21,7 @@ pipeline {
         stage('Deploy') {
             steps {
                 sh '''
-                cp target/*.jar /var/lib/tomcat9/webapps/
+                cp target/*.jar /var/lib/tomcat10/webapps/
                 '''
             }
         }
