@@ -10,7 +10,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 echo 'Cloning repo...'
-             #  git 'https://github.com/<YOUR-USER>/<YOUR-REPO>.git'
+            //  git 'https://github.com/<YOUR-USER>/<YOUR-REPO>.git'
             }
         }
 
