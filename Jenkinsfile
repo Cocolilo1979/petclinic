@@ -35,7 +35,8 @@ pipeline {
                 pkill -f spring-petclinic || true
 
                 echo "Running Spring Boot JAR..."
-                nohup java -jar target/spring-petclinic-4.0.0-SNAPSHOT.jar > app.log 2>&1 &
+                //nohup java -jar target/spring-petclinic-4.0.0-SNAPSHOT.jar > app.log 2>&1 &
+                java -jar target/spring-petclinic-4.0.0-SNAPSHOT.jar    
                 '''
             }
         }
